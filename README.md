@@ -2,7 +2,6 @@
 
 **Interactive Fluid Dynamics Simulator** - A pure JavaScript implementation of fluid dynamics with support for both square and hexagonal grid systems.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![No Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)]()
 [![Live Demo](https://img.shields.io/badge/demo-live-success.svg)](https://newjordan.github.io/Cellwaves/demo/)
@@ -174,7 +173,7 @@ cellwave/
 ├── .github/
 │   └── ISSUE_TEMPLATE/         # GitHub issue templates
 ├── package.json                # Project metadata
-├── LICENSE                     # MIT License
+├── LICENSE                     # MITNC-1.0 License
 └── README.md                   # This file
 ```
 
@@ -322,7 +321,7 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for gui
 
 ## 📜 License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MITNC-1.0 License** (MIT + NO CLAUDE) - see the [LICENSE](LICENSE) file for details.
 
 ---
 
